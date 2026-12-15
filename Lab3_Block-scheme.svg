@@ -1,0 +1,509 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="80.0 -16.0 3735.0 2432.0" width="3735" height="2432">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#000000"/>
+    </marker>
+  </defs>
+  <rect x="80.0" y="-16.0" width="3735.0" height="2432.0" fill="#ffffff"/>
+  <g id="edges">
+    <polyline points="250.0,86.0 250.0,119.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="250.0,171.0 250.0,204.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="250.0,256.0 250.0,289.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="250.0,341.0 250.0,374.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="250.0,426.0 250.0,458.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="250.0,532.0 250.0,575.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="250.0,575.0 420.0,575.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter" marker-end="url(#arrow)"/>
+    <rect x="258.0" y="558.0" width="10.8" height="14" fill="#ffffff" fill-opacity="0.92"/>
+    <text x="260.0" y="569.0" text-anchor="start" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">1</text>
+    <polyline points="530.0,601.0 530.0,615.0 250.0,615.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter" marker-end="url(#arrow)"/>
+    <polyline points="250.0,615.0 250.0,655.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="250.0,655.0 420.0,655.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter" marker-end="url(#arrow)"/>
+    <rect x="258.0" y="638.0" width="10.8" height="14" fill="#ffffff" fill-opacity="0.92"/>
+    <text x="260.0" y="649.0" text-anchor="start" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">2</text>
+    <polyline points="530.0,681.0 530.0,695.0 250.0,695.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter" marker-end="url(#arrow)"/>
+    <polyline points="250.0,695.0 250.0,735.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="250.0,735.0 420.0,735.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter" marker-end="url(#arrow)"/>
+    <rect x="258.0" y="718.0" width="10.8" height="14" fill="#ffffff" fill-opacity="0.92"/>
+    <text x="260.0" y="729.0" text-anchor="start" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">3</text>
+    <polyline points="530.0,761.0 530.0,775.0 250.0,775.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter" marker-end="url(#arrow)"/>
+    <polyline points="250.0,775.0 250.0,815.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="250.0,815.0 420.0,815.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter" marker-end="url(#arrow)"/>
+    <rect x="258.0" y="798.0" width="10.8" height="14" fill="#ffffff" fill-opacity="0.92"/>
+    <text x="260.0" y="809.0" text-anchor="start" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">4</text>
+    <polyline points="530.0,841.0 530.0,855.0 250.0,855.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter" marker-end="url(#arrow)"/>
+    <polyline points="250.0,855.0 250.0,895.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="250.0,895.0 420.0,895.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter" marker-end="url(#arrow)"/>
+    <rect x="258.0" y="878.0" width="51.6" height="14" fill="#ffffff" fill-opacity="0.92"/>
+    <text x="260.0" y="889.0" text-anchor="start" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">default</text>
+    <polyline points="530.0,921.0 530.0,935.0 250.0,935.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter" marker-end="url(#arrow)"/>
+    <polyline points="250.0,935.0 250.0,969.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="250.0,1021.0 250.0,1054.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="250.0,1226.0 250.0,1259.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="250.0,1311.0 250.0,1344.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="250.0,1396.0 250.0,1429.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="250.0,1481.0 250.0,1514.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="250.0,1566.0 250.0,1599.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="250.0,1651.0 250.0,1684.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="250.0,1856.0 250.0,1889.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="250.0,1941.0 250.0,1974.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="250.0,2026.0 250.0,2059.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="250.0,2111.0 250.0,2144.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="250.0,2196.0 250.0,2229.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="250.0,2281.0 250.0,2314.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="920.0,86.0 920.0,119.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="920.0,171.0 920.0,204.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="920.0,256.0 920.0,289.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="920.0,341.0 920.0,374.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="920.0,426.0 920.0,459.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="920.0,511.0 920.0,544.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="920.0,596.0 920.0,629.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="920.0,681.0 920.0,712.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="920.0,788.0 920.0,829.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <rect x="926.0" y="793.0" width="17.6" height="14" fill="#ffffff" fill-opacity="0.92"/>
+    <text x="928.0" y="804.0" text-anchor="start" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Да</text>
+    <polyline points="920.0,881.0 920.0,915.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="1040.0,750.0 1090.0,750.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <rect x="1048.0" y="733.0" width="24.4" height="14" fill="#ffffff" fill-opacity="0.92"/>
+    <text x="1050.0" y="744.0" text-anchor="start" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Нет</text>
+    <polyline points="1200.0,776.0 1200.0,915.0 920.0,915.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter" marker-end="url(#arrow)"/>
+    <polyline points="920.0,915.0 920.0,944.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="920.0,996.0 920.0,1029.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="920.0,1081.0 920.0,1114.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="920.0,1166.0 920.0,1199.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="920.0,1251.0 920.0,1284.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="920.0,1336.0 920.0,1369.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="920.0,1546.0 920.0,1579.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="920.0,1631.0 920.0,1666.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="920.0,1724.0 920.0,1759.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="920.0,1936.0 920.0,1969.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="920.0,2021.0 920.0,2054.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="1580.0,86.0 1580.0,119.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="1580.0,171.0 1580.0,204.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="1580.0,256.0 1580.0,289.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="1580.0,341.0 1580.0,374.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="1580.0,426.0 1580.0,457.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="1580.0,533.0 1580.0,567.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <rect x="1586.0" y="538.0" width="17.6" height="14" fill="#ffffff" fill-opacity="0.92"/>
+    <text x="1588.0" y="549.0" text-anchor="start" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Да</text>
+    <polyline points="1580.0,643.0 1580.0,679.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <rect x="1586.0" y="648.0" width="17.6" height="14" fill="#ffffff" fill-opacity="0.92"/>
+    <text x="1588.0" y="659.0" text-anchor="start" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Да</text>
+    <polyline points="1580.0,731.0 1580.0,764.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="1580.0,816.0 1580.0,845.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="1690.0,605.0 1742.5,605.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <rect x="1698.0" y="588.0" width="24.4" height="14" fill="#ffffff" fill-opacity="0.92"/>
+    <text x="1700.0" y="599.0" text-anchor="start" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Нет</text>
+    <polyline points="1860.0,631.0 1860.0,845.0 1580.0,845.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter" marker-end="url(#arrow)"/>
+    <polyline points="1580.0,845.0 1580.0,875.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="1702.5,495.0 2017.5,495.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <rect x="1710.5" y="478.0" width="24.4" height="14" fill="#ffffff" fill-opacity="0.92"/>
+    <text x="1712.5" y="489.0" text-anchor="start" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Нет</text>
+    <polyline points="2140.0,521.0 2140.0,875.0 1580.0,875.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter" marker-end="url(#arrow)"/>
+    <polyline points="1580.0,875.0 1580.0,907.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="1580.0,983.0 1580.0,1019.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <rect x="1586.0" y="988.0" width="17.6" height="14" fill="#ffffff" fill-opacity="0.92"/>
+    <text x="1588.0" y="999.0" text-anchor="start" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Да</text>
+    <polyline points="1580.0,1071.0 1580.0,1100.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="1690.0,945.0 1860.0,945.0 1860.0,1100.0 1580.0,1100.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter" marker-end="url(#arrow)"/>
+    <rect x="1698.0" y="928.0" width="24.4" height="14" fill="#ffffff" fill-opacity="0.92"/>
+    <text x="1700.0" y="939.0" text-anchor="start" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Нет</text>
+    <polyline points="1580.0,1100.0 1580.0,1129.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="1580.0,1181.0 1580.0,1214.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="1580.0,1396.0 1580.0,1429.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="1580.0,1481.0 1580.0,1514.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="1580.0,1566.0 1580.0,1599.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="1580.0,1651.0 1580.0,1684.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="1580.0,1736.0 1580.0,1769.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="1580.0,1821.0 1580.0,1854.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="1580.0,1906.0 1580.0,1939.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="1580.0,1991.0 1580.0,2022.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="1580.0,2098.0 1580.0,2134.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <rect x="1586.0" y="2103.0" width="17.6" height="14" fill="#ffffff" fill-opacity="0.92"/>
+    <text x="1588.0" y="2114.0" text-anchor="start" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Да</text>
+    <polyline points="1580.0,2186.0 1580.0,2215.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="1690.0,2060.0 1745.0,2060.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <rect x="1698.0" y="2043.0" width="24.4" height="14" fill="#ffffff" fill-opacity="0.92"/>
+    <text x="1700.0" y="2054.0" text-anchor="start" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Нет</text>
+    <polyline points="1860.0,2086.0 1860.0,2119.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="1860.0,2171.0 1860.0,2215.0 1580.0,2215.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter" marker-end="url(#arrow)"/>
+    <polyline points="1580.0,2215.0 1580.0,2244.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="2480.0,86.0 2480.0,119.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="2480.0,171.0 2480.0,204.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="2480.0,256.0 2480.0,289.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="2480.0,341.0 2480.0,374.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="2480.0,426.0 2480.0,459.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="2480.0,511.0 2480.0,544.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="2480.0,596.0 2480.0,629.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="2480.0,681.0 2480.0,714.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="2480.0,766.0 2480.0,799.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="2480.0,851.0 2480.0,884.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="2480.0,936.0 2480.0,969.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="2480.0,1021.0 2480.0,1054.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="2480.0,1236.0 2480.0,1269.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="2480.0,1321.0 2480.0,1354.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="2480.0,1406.0 2480.0,1439.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="2480.0,1491.0 2480.0,1524.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="2480.0,1576.0 2480.0,1607.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="2480.0,1683.0 2480.0,1719.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <rect x="2486.0" y="1688.0" width="17.6" height="14" fill="#ffffff" fill-opacity="0.92"/>
+    <text x="2488.0" y="1699.0" text-anchor="start" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Да</text>
+    <polyline points="2480.0,1771.0 2480.0,1800.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="2590.0,1645.0 2750.0,1645.0 2750.0,1800.0 2480.0,1800.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter" marker-end="url(#arrow)"/>
+    <rect x="2598.0" y="1628.0" width="24.4" height="14" fill="#ffffff" fill-opacity="0.92"/>
+    <text x="2600.0" y="1639.0" text-anchor="start" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Нет</text>
+    <polyline points="2480.0,1800.0 2480.0,1829.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="2480.0,1881.0 2480.0,1914.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="3100.0,86.0 3100.0,119.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="3100.0,171.0 3100.0,204.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="3100.0,256.0 3100.0,287.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="3100.0,363.0 3100.0,399.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <rect x="3106.0" y="368.0" width="17.6" height="14" fill="#ffffff" fill-opacity="0.92"/>
+    <text x="3108.0" y="379.0" text-anchor="start" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Да</text>
+    <polyline points="3100.0,451.0 3100.0,515.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="3210.0,325.0 3260.0,325.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <rect x="3218.0" y="308.0" width="24.4" height="14" fill="#ffffff" fill-opacity="0.92"/>
+    <text x="3220.0" y="319.0" text-anchor="start" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Нет</text>
+    <polyline points="3370.0,363.0 3370.0,399.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <rect x="3376.0" y="368.0" width="17.6" height="14" fill="#ffffff" fill-opacity="0.92"/>
+    <text x="3378.0" y="379.0" text-anchor="start" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Да</text>
+    <polyline points="3370.0,451.0 3370.0,480.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="3480.0,325.0 3535.0,325.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <rect x="3488.0" y="308.0" width="24.4" height="14" fill="#ffffff" fill-opacity="0.92"/>
+    <text x="3490.0" y="319.0" text-anchor="start" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Нет</text>
+    <polyline points="3650.0,357.0 3650.0,480.0 3370.0,480.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter" marker-end="url(#arrow)"/>
+    <polyline points="3370.0,480.0 3370.0,515.0 3100.0,515.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter" marker-end="url(#arrow)"/>
+    <polyline points="3100.0,515.0 3100.0,544.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="3100.0,596.0 3100.0,629.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="3100.0,816.0 3100.0,849.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="3100.0,901.0 3100.0,934.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="3100.0,986.0 3100.0,1019.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="3100.0,1071.0 3100.0,1104.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="3100.0,1156.0 3100.0,1189.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="3100.0,1376.0 3100.0,1409.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="3100.0,1461.0 3100.0,1494.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="3100.0,1681.0 3100.0,1712.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="3100.0,1788.0 3100.0,1829.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <rect x="3106.0" y="1793.0" width="17.6" height="14" fill="#ffffff" fill-opacity="0.92"/>
+    <text x="3108.0" y="1804.0" text-anchor="start" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Да</text>
+    <polyline points="3100.0,1881.0 3100.0,1915.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <polyline points="3217.5,1750.0 3250.0,1750.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <rect x="3225.5" y="1733.0" width="24.4" height="14" fill="#ffffff" fill-opacity="0.92"/>
+    <text x="3227.5" y="1744.0" text-anchor="start" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Нет</text>
+    <polyline points="3370.0,1776.0 3370.0,1915.0 3100.0,1915.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter" marker-end="url(#arrow)"/>
+    <polyline points="3100.0,1915.0 3100.0,1949.0" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+  </g>
+  <g id="nodes">
+    <rect x="140.0" y="34.0" width="220.0" height="52.0" rx="26.0" ry="26.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="250.0" y="63.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Начало</text>
+    <rect x="140.0" y="119.0" width="220.0" height="52.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="250.0" y="148.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">always = true</text>
+    <polygon points="140.0,216.0 152.0,204.0 348.0,204.0 360.0,216.0 360.0,256.0 140.0,256.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="250.0" y="233.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Цикл 1: Пока always = true</text>
+    <polygon points="150.0,289.0 380.0,289.0 350.0,341.0 120.0,341.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="250.0" y="310.6" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Вывод меню</text>
+    <text x="250.0" y="325.6" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">(пункты 1–4)</text>
+    <rect x="140.0" y="374.0" width="220.0" height="52.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <line x1="152.0" y1="374.0" x2="152.0" y2="426.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <line x1="348.0" y1="374.0" x2="348.0" y2="426.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="250.0" y="403.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Choice = ReadIntConsole()</text>
+    <polygon points="250.0,458.0 360.0,495.0 250.0,532.0 140.0,495.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="250.0" y="498.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Значение Choice</text>
+    <rect x="420.0" y="549.0" width="220.0" height="52.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <line x1="432.0" y1="549.0" x2="432.0" y2="601.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <line x1="628.0" y1="549.0" x2="628.0" y2="601.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="530.0" y="578.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Game()</text>
+    <rect x="420.0" y="629.0" width="220.0" height="52.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <line x1="432.0" y1="629.0" x2="432.0" y2="681.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <line x1="628.0" y1="629.0" x2="628.0" y2="681.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="530.0" y="658.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Author()</text>
+    <rect x="420.0" y="709.0" width="220.0" height="52.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <line x1="432.0" y1="709.0" x2="432.0" y2="761.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <line x1="628.0" y1="709.0" x2="628.0" y2="761.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="530.0" y="738.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">ArraySorting()</text>
+    <rect x="420.0" y="789.0" width="220.0" height="52.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <line x1="432.0" y1="789.0" x2="432.0" y2="841.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <line x1="628.0" y1="789.0" x2="628.0" y2="841.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="530.0" y="818.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">always = !Exit()</text>
+    <polygon points="435.0,869.0 655.0,869.0 625.0,921.0 405.0,921.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="530.0" y="898.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Вывод «Ошибка»</text>
+    <polygon points="140.0,969.0 360.0,969.0 360.0,1009.0 348.0,1021.0 152.0,1021.0 140.0,1009.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="250.0" y="998.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Цикл 1</text>
+    <rect x="140.0" y="1054.0" width="220.0" height="52.0" rx="26.0" ry="26.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="250.0" y="1083.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Конец</text>
+    <rect x="140.0" y="1174.0" width="220.0" height="52.0" rx="26.0" ry="26.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="250.0" y="1203.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Начало ReadIntConsole()</text>
+    <polygon points="150.0,1259.0 380.0,1259.0 350.0,1311.0 120.0,1311.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="250.0" y="1288.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Ввод строки s</text>
+    <polygon points="135.0,1356.0 147.0,1344.0 353.0,1344.0 365.0,1356.0 365.0,1396.0 135.0,1396.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="250.0" y="1365.6" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Цикл 2: Пока</text>
+    <text x="250.0" y="1380.6" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">int.TryParse(s, out Result) = false</text>
+    <polygon points="145.0,1429.0 385.0,1429.0 355.0,1481.0 115.0,1481.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="250.0" y="1450.6" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Вывод «Ошибка!</text>
+    <text x="250.0" y="1465.6" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Введите цифру от 1 до 4»</text>
+    <polygon points="150.0,1514.0 380.0,1514.0 350.0,1566.0 120.0,1566.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="250.0" y="1543.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Ввод строки s</text>
+    <polygon points="140.0,1599.0 360.0,1599.0 360.0,1639.0 348.0,1651.0 152.0,1651.0 140.0,1639.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="250.0" y="1628.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Цикл 2</text>
+    <rect x="140.0" y="1684.0" width="220.0" height="52.0" rx="26.0" ry="26.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="250.0" y="1713.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Возврат Result</text>
+    <rect x="140.0" y="1804.0" width="220.0" height="52.0" rx="26.0" ry="26.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="250.0" y="1833.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Начало ReadDoubleConsole()</text>
+    <polygon points="150.0,1889.0 380.0,1889.0 350.0,1941.0 120.0,1941.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="250.0" y="1918.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Ввод строки s</text>
+    <polygon points="130.0,1986.0 142.0,1974.0 358.0,1974.0 370.0,1986.0 370.0,2026.0 130.0,2026.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="250.0" y="1995.6" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Цикл 3: Пока</text>
+    <text x="250.0" y="2010.6" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">double.TryParse(s, out Result) = false</text>
+    <polygon points="150.0,2059.0 380.0,2059.0 350.0,2111.0 120.0,2111.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="250.0" y="2080.6" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Вывод «Ошибка!</text>
+    <text x="250.0" y="2095.6" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Введите число»</text>
+    <polygon points="150.0,2144.0 380.0,2144.0 350.0,2196.0 120.0,2196.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="250.0" y="2173.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Ввод строки s</text>
+    <polygon points="140.0,2229.0 360.0,2229.0 360.0,2269.0 348.0,2281.0 152.0,2281.0 140.0,2269.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="250.0" y="2258.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Цикл 3</text>
+    <rect x="140.0" y="2314.0" width="220.0" height="52.0" rx="26.0" ry="26.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="250.0" y="2343.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Возврат Result</text>
+    <rect x="810.0" y="34.0" width="220.0" height="52.0" rx="26.0" ry="26.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="920.0" y="63.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Начало Game()</text>
+    <rect x="810.0" y="119.0" width="220.0" height="52.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="920.0" y="140.6" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">PI = Math.PI; b = 0;</text>
+    <text x="920.0" y="155.6" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">isBcorrect = false</text>
+    <polygon points="817.5,204.0 1052.5,204.0 1022.5,256.0 787.5,256.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="920.0" y="233.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Вывод «Введите число a:»</text>
+    <rect x="810.0" y="289.0" width="220.0" height="52.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <line x1="822.0" y1="289.0" x2="822.0" y2="341.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <line x1="1018.0" y1="289.0" x2="1018.0" y2="341.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="920.0" y="318.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">a = ReadDoubleConsole()</text>
+    <rect x="810.0" y="374.0" width="220.0" height="52.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="920.0" y="403.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">a = a * PI / 180</text>
+    <polygon points="810.0,471.0 822.0,459.0 1018.0,459.0 1030.0,471.0 1030.0,511.0 810.0,511.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="920.0" y="480.6" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Цикл 4: Пока</text>
+    <text x="920.0" y="495.6" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">isBcorrect = false</text>
+    <polygon points="812.5,544.0 1057.5,544.0 1027.5,596.0 782.5,596.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="920.0" y="565.6" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Вывод «Введите число b</text>
+    <text x="920.0" y="580.6" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">(cos(b) не отрицателен):»</text>
+    <rect x="810.0" y="629.0" width="220.0" height="52.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <line x1="822.0" y1="629.0" x2="822.0" y2="681.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <line x1="1018.0" y1="629.0" x2="1018.0" y2="681.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="920.0" y="658.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">b = ReadDoubleConsole()</text>
+    <polygon points="920.0,712.0 1040.0,750.0 920.0,788.0 800.0,750.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="920.0" y="753.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Math.Cos(b * PI / 180) &lt; 0?</text>
+    <polygon points="815.0,829.0 1055.0,829.0 1025.0,881.0 785.0,881.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="920.0" y="858.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Вывод «cos(b) отрицателен»</text>
+    <rect x="1090.0" y="724.0" width="220.0" height="52.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="1200.0" y="753.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">isBcorrect = true</text>
+    <polygon points="810.0,944.0 1030.0,944.0 1030.0,984.0 1018.0,996.0 822.0,996.0 810.0,984.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="920.0" y="973.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Цикл 4</text>
+    <rect x="810.0" y="1029.0" width="220.0" height="52.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="920.0" y="1058.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">b = b * PI / 180</text>
+    <polygon points="820.0,1114.0 1050.0,1114.0 1020.0,1166.0 790.0,1166.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="920.0" y="1143.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Вывод формулы f</text>
+    <rect x="810.0" y="1199.0" width="220.0" height="52.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <line x1="822.0" y1="1199.0" x2="822.0" y2="1251.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <line x1="1018.0" y1="1199.0" x2="1018.0" y2="1251.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="920.0" y="1228.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">result = calc(a, b)</text>
+    <rect x="810.0" y="1284.0" width="220.0" height="52.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <line x1="822.0" y1="1284.0" x2="822.0" y2="1336.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <line x1="1018.0" y1="1284.0" x2="1018.0" y2="1336.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="920.0" y="1313.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Play(result)</text>
+    <rect x="810.0" y="1369.0" width="220.0" height="52.0" rx="26.0" ry="26.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="920.0" y="1398.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Конец Game()</text>
+    <rect x="810.0" y="1494.0" width="220.0" height="52.0" rx="26.0" ry="26.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="920.0" y="1523.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Начало calc(a, b)</text>
+    <rect x="810.0" y="1579.0" width="220.0" height="52.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="920.0" y="1608.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">PI = Math.PI</text>
+    <rect x="787.5" y="1666.0" width="265.0" height="58.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="920.0" y="1690.6" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">res = Math.Round(Math.Sin(3*PI/4 + a/3)^2</text>
+    <text x="920.0" y="1705.6" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">+ Math.Sqrt(Math.Cos(b)), 2)</text>
+    <rect x="810.0" y="1759.0" width="220.0" height="52.0" rx="26.0" ry="26.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="920.0" y="1788.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Возврат res</text>
+    <rect x="810.0" y="1884.0" width="220.0" height="52.0" rx="26.0" ry="26.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="920.0" y="1913.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Начало Author()</text>
+    <polygon points="817.5,1969.0 1052.5,1969.0 1022.5,2021.0 787.5,2021.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="920.0" y="1990.6" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Вывод ФИО студента</text>
+    <text x="920.0" y="2005.6" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">и номера группы</text>
+    <rect x="810.0" y="2054.0" width="220.0" height="52.0" rx="26.0" ry="26.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="920.0" y="2083.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Конец Author()</text>
+    <rect x="1470.0" y="34.0" width="220.0" height="52.0" rx="26.0" ry="26.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="1580.0" y="63.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Начало Play(result)</text>
+    <rect x="1470.0" y="119.0" width="220.0" height="52.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="1580.0" y="140.6" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">attempt = 0;</text>
+    <text x="1580.0" y="155.6" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">answer = double.MaxValue</text>
+    <polygon points="1470.0,216.0 1482.0,204.0 1678.0,204.0 1690.0,216.0 1690.0,256.0 1470.0,256.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="1580.0" y="225.6" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Цикл 5: Пока attempt &lt; 3</text>
+    <text x="1580.0" y="240.6" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">и answer ≠ result</text>
+    <polygon points="1470.0,289.0 1720.0,289.0 1690.0,341.0 1440.0,341.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="1580.0" y="310.6" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Вывод «Попытка {attempt + 1} из 3.</text>
+    <text x="1580.0" y="325.6" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Введите ваш ответ»</text>
+    <polygon points="1480.0,374.0 1710.0,374.0 1680.0,426.0 1450.0,426.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="1580.0" y="403.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Ввод строки s</text>
+    <polygon points="1580.0,457.0 1702.5,495.0 1580.0,533.0 1457.5,495.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="1580.0" y="498.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">double.TryParse(s, out answer)?</text>
+    <polygon points="1580.0,567.0 1690.0,605.0 1580.0,643.0 1470.0,605.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="1580.0" y="608.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">answer ≠ result?</text>
+    <polygon points="1477.5,679.0 1712.5,679.0 1682.5,731.0 1447.5,731.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="1580.0" y="708.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Вывод «Ответ неверный»</text>
+    <rect x="1470.0" y="764.0" width="220.0" height="52.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="1580.0" y="793.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">attempt = attempt + 1</text>
+    <polygon points="1757.5,579.0 1992.5,579.0 1962.5,631.0 1727.5,631.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="1860.0" y="608.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Вывод «Ответ верный»</text>
+    <polygon points="2032.5,469.0 2277.5,469.0 2247.5,521.0 2002.5,521.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="2140.0" y="498.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Вывод «Вводите только числа»</text>
+    <polygon points="1580.0,907.0 1690.0,945.0 1580.0,983.0 1470.0,945.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="1580.0" y="940.6" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">attempt = 3 и</text>
+    <text x="1580.0" y="955.6" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">answer ≠ result?</text>
+    <polygon points="1475.0,1019.0 1715.0,1019.0 1685.0,1071.0 1445.0,1071.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="1580.0" y="1040.6" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Вывод «Правильный ответ</text>
+    <text x="1580.0" y="1055.6" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">был: {result}»</text>
+    <polygon points="1470.0,1129.0 1690.0,1129.0 1690.0,1169.0 1678.0,1181.0 1482.0,1181.0 1470.0,1169.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="1580.0" y="1158.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Цикл 5</text>
+    <rect x="1470.0" y="1214.0" width="220.0" height="52.0" rx="26.0" ry="26.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="1580.0" y="1243.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Конец Play(result)</text>
+    <rect x="1470.0" y="1344.0" width="220.0" height="52.0" rx="26.0" ry="26.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="1580.0" y="1373.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Начало Exit()</text>
+    <polygon points="1470.0,1429.0 1720.0,1429.0 1690.0,1481.0 1440.0,1481.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="1580.0" y="1450.6" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Вывод «Вы точно хотите выйти?</text>
+    <text x="1580.0" y="1465.6" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">д - да, н - нет»</text>
+    <polygon points="1480.0,1514.0 1710.0,1514.0 1680.0,1566.0 1450.0,1566.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="1580.0" y="1543.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Ввод s</text>
+    <polygon points="1470.0,1611.0 1482.0,1599.0 1678.0,1599.0 1690.0,1611.0 1690.0,1651.0 1470.0,1651.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="1580.0" y="1620.6" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Цикл 6: Пока</text>
+    <text x="1580.0" y="1635.6" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">s ≠ «д» и s ≠ «н»</text>
+    <polygon points="1470.0,1684.0 1720.0,1684.0 1690.0,1736.0 1440.0,1736.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="1580.0" y="1713.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Вывод «Ошибка! Введите д или н»</text>
+    <polygon points="1470.0,1769.0 1720.0,1769.0 1690.0,1821.0 1440.0,1821.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="1580.0" y="1790.6" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Вывод «Вы точно хотите выйти?</text>
+    <text x="1580.0" y="1805.6" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">д - да, н - нет»</text>
+    <polygon points="1480.0,1854.0 1710.0,1854.0 1680.0,1906.0 1450.0,1906.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="1580.0" y="1883.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Ввод s</text>
+    <polygon points="1470.0,1939.0 1690.0,1939.0 1690.0,1979.0 1678.0,1991.0 1482.0,1991.0 1470.0,1979.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="1580.0" y="1968.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Цикл 6</text>
+    <polygon points="1580.0,2022.0 1690.0,2060.0 1580.0,2098.0 1470.0,2060.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="1580.0" y="2063.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">s = «д»?</text>
+    <rect x="1470.0" y="2134.0" width="220.0" height="52.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="1580.0" y="2163.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">res = true</text>
+    <polygon points="1760.0,2034.0 1990.0,2034.0 1960.0,2086.0 1730.0,2086.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="1860.0" y="2063.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Вывод «Отмена»</text>
+    <rect x="1750.0" y="2119.0" width="220.0" height="52.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="1860.0" y="2148.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">res = false</text>
+    <rect x="1470.0" y="2244.0" width="220.0" height="52.0" rx="26.0" ry="26.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="1580.0" y="2273.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Возврат res</text>
+    <rect x="2370.0" y="34.0" width="220.0" height="52.0" rx="26.0" ry="26.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="2480.0" y="63.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Начало ArraySorting()</text>
+    <rect x="2370.0" y="119.0" width="220.0" height="52.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <line x1="2382.0" y1="119.0" x2="2382.0" y2="171.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <line x1="2578.0" y1="119.0" x2="2578.0" y2="171.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="2480.0" y="148.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">size = ArrayLength()</text>
+    <rect x="2362.5" y="204.0" width="235.0" height="52.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <line x1="2374.5" y1="204.0" x2="2374.5" y2="256.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <line x1="2585.5" y1="204.0" x2="2585.5" y2="256.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="2480.0" y="233.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">originalArray = CreateArray(size)</text>
+    <rect x="2357.5" y="289.0" width="245.0" height="52.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <line x1="2369.5" y1="289.0" x2="2369.5" y2="341.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <line x1="2590.5" y1="289.0" x2="2590.5" y2="341.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="2480.0" y="318.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Gnome = CloneArray(originalArray)</text>
+    <polygon points="2377.5,374.0 2612.5,374.0 2582.5,426.0 2347.5,426.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="2480.0" y="403.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Вывод «Исходный массив:»</text>
+    <rect x="2370.0" y="459.0" width="220.0" height="52.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <line x1="2382.0" y1="459.0" x2="2382.0" y2="511.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <line x1="2578.0" y1="459.0" x2="2578.0" y2="511.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="2480.0" y="488.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">PrintArray(originalArray)</text>
+    <rect x="2370.0" y="544.0" width="220.0" height="52.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="2480.0" y="565.6" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">swGnome = new Stopwatch();</text>
+    <text x="2480.0" y="580.6" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">swGnome.Start()</text>
+    <rect x="2370.0" y="629.0" width="220.0" height="52.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <line x1="2382.0" y1="629.0" x2="2382.0" y2="681.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <line x1="2578.0" y1="629.0" x2="2578.0" y2="681.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="2480.0" y="658.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Gnome = GnomeSort(Gnome)</text>
+    <rect x="2370.0" y="714.0" width="220.0" height="52.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="2480.0" y="743.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">swGnome.Stop()</text>
+    <polygon points="2370.0,799.0 2620.0,799.0 2590.0,851.0 2340.0,851.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="2480.0" y="828.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Вывод «Массив после сортировки:»</text>
+    <rect x="2370.0" y="884.0" width="220.0" height="52.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <line x1="2382.0" y1="884.0" x2="2382.0" y2="936.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <line x1="2578.0" y1="884.0" x2="2578.0" y2="936.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="2480.0" y="913.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">PrintArray(Gnome)</text>
+    <polygon points="2372.5,969.0 2617.5,969.0 2587.5,1021.0 2342.5,1021.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="2480.0" y="990.6" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Вывод времени выполнения</text>
+    <text x="2480.0" y="1005.6" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">гномьей сортировки</text>
+    <rect x="2370.0" y="1054.0" width="220.0" height="52.0" rx="26.0" ry="26.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="2480.0" y="1083.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Конец ArraySorting()</text>
+    <rect x="2370.0" y="1184.0" width="220.0" height="52.0" rx="26.0" ry="26.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="2480.0" y="1213.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Начало ArrayLength()</text>
+    <rect x="2370.0" y="1269.0" width="220.0" height="52.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="2480.0" y="1298.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Length = 0</text>
+    <polygon points="2370.0,1366.0 2382.0,1354.0 2578.0,1354.0 2590.0,1366.0 2590.0,1406.0 2370.0,1406.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="2480.0" y="1383.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Цикл 7: Пока Length ≤ 0</text>
+    <polygon points="2375.0,1439.0 2615.0,1439.0 2585.0,1491.0 2345.0,1491.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="2480.0" y="1460.6" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Вывод «Введите размер</text>
+    <text x="2480.0" y="1475.6" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">массива n больше 0»</text>
+    <rect x="2370.0" y="1524.0" width="220.0" height="52.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <line x1="2382.0" y1="1524.0" x2="2382.0" y2="1576.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <line x1="2578.0" y1="1524.0" x2="2578.0" y2="1576.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="2480.0" y="1553.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Length = ReadIntConsole()</text>
+    <polygon points="2480.0,1607.0 2590.0,1645.0 2480.0,1683.0 2370.0,1645.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="2480.0" y="1648.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Length ≤ 0?</text>
+    <polygon points="2375.0,1719.0 2615.0,1719.0 2585.0,1771.0 2345.0,1771.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="2480.0" y="1740.6" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Вывод «Размер массива</text>
+    <text x="2480.0" y="1755.6" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">должен быть больше 0»</text>
+    <polygon points="2370.0,1829.0 2590.0,1829.0 2590.0,1869.0 2578.0,1881.0 2382.0,1881.0 2370.0,1869.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="2480.0" y="1858.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Цикл 7</text>
+    <rect x="2370.0" y="1914.0" width="220.0" height="52.0" rx="26.0" ry="26.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="2480.0" y="1943.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Возврат Length</text>
+    <rect x="2990.0" y="34.0" width="220.0" height="52.0" rx="26.0" ry="26.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="3100.0" y="63.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Начало GnomeSort(array)</text>
+    <rect x="2990.0" y="119.0" width="220.0" height="52.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="3100.0" y="148.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">index = 0</text>
+    <polygon points="2990.0,216.0 3002.0,204.0 3198.0,204.0 3210.0,216.0 3210.0,256.0 2990.0,256.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="3100.0" y="225.6" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Цикл 9: Пока</text>
+    <text x="3100.0" y="240.6" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">index &lt; array.Length</text>
+    <polygon points="3100.0,287.0 3210.0,325.0 3100.0,363.0 2990.0,325.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="3100.0" y="328.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">index = 0?</text>
+    <rect x="2990.0" y="399.0" width="220.0" height="52.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="3100.0" y="428.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">index = index + 1</text>
+    <polygon points="3370.0,287.0 3480.0,325.0 3370.0,363.0 3260.0,325.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="3370.0" y="320.6" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">array[index] ≥</text>
+    <text x="3370.0" y="335.6" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">array[index - 1]?</text>
+    <rect x="3260.0" y="399.0" width="220.0" height="52.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="3370.0" y="428.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">index = index + 1</text>
+    <rect x="3535.0" y="293.0" width="230.0" height="64.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="3650.0" y="313.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">temp = array[index];</text>
+    <text x="3650.0" y="328.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">array[index] = array[index - 1];</text>
+    <text x="3650.0" y="343.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">array[index - 1] = temp; index--</text>
+    <polygon points="2990.0,544.0 3210.0,544.0 3210.0,584.0 3198.0,596.0 3002.0,596.0 2990.0,584.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="3100.0" y="573.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Цикл 9</text>
+    <rect x="2990.0" y="629.0" width="220.0" height="52.0" rx="26.0" ry="26.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="3100.0" y="658.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Возврат array</text>
+    <rect x="2990.0" y="764.0" width="220.0" height="52.0" rx="26.0" ry="26.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="3100.0" y="793.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Начало CreateArray(Length)</text>
+    <rect x="2990.0" y="849.0" width="220.0" height="52.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="3100.0" y="870.6" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">array = new int[Length];</text>
+    <text x="3100.0" y="885.6" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">rand = new Random()</text>
+    <polygon points="2990.0,946.0 3002.0,934.0 3198.0,934.0 3210.0,946.0 3210.0,986.0 2990.0,986.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="3100.0" y="963.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Цикл 8: i = 0; i &lt; Length; i++</text>
+    <rect x="2990.0" y="1019.0" width="220.0" height="52.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="3100.0" y="1048.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">array[i] = rand.Next()</text>
+    <polygon points="2990.0,1104.0 3210.0,1104.0 3210.0,1144.0 3198.0,1156.0 3002.0,1156.0 2990.0,1144.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="3100.0" y="1133.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Цикл 8</text>
+    <rect x="2990.0" y="1189.0" width="220.0" height="52.0" rx="26.0" ry="26.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="3100.0" y="1218.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Возврат array</text>
+    <rect x="2985.0" y="1324.0" width="230.0" height="52.0" rx="26.0" ry="26.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="3100.0" y="1353.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Начало CloneArray(OriginalArray)</text>
+    <rect x="2985.0" y="1409.0" width="230.0" height="52.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="3100.0" y="1438.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">copy = (int[])OriginalArray.Clone()</text>
+    <rect x="2990.0" y="1494.0" width="220.0" height="52.0" rx="26.0" ry="26.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="3100.0" y="1523.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Возврат copy</text>
+    <rect x="2985.0" y="1629.0" width="230.0" height="52.0" rx="26.0" ry="26.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="3100.0" y="1658.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Начало PrintArray(Originalarray)</text>
+    <polygon points="3100.0,1712.0 3217.5,1750.0 3100.0,1788.0 2982.5,1750.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="3100.0" y="1753.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Originalarray.Length &gt; 10?</text>
+    <polygon points="2987.5,1829.0 3242.5,1829.0 3212.5,1881.0 2957.5,1881.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="3100.0" y="1850.6" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Вывод «Массивы не могут быть</text>
+    <text x="3100.0" y="1865.6" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">выведены т.к. их длина больше 10»</text>
+    <polygon points="3265.0,1724.0 3505.0,1724.0 3475.0,1776.0 3235.0,1776.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="3370.0" y="1745.6" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Вывод элементов массива</text>
+    <text x="3370.0" y="1760.6" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">через запятую</text>
+    <rect x="2985.0" y="1949.0" width="230.0" height="52.0" rx="26.0" ry="26.0" fill="#ffffff" stroke="#000000" stroke-width="1.3" stroke-linejoin="miter"/>
+    <text x="3100.0" y="1978.1" text-anchor="middle" font-family="Times New Roman, Liberation Serif, DejaVu Serif, serif" font-size="12" fill="#000000">Конец PrintArray(Originalarray)</text>
+  </g>
+</svg>
